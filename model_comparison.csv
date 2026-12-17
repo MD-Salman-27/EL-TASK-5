@@ -1,0 +1,4 @@
+Model,Train,Test,CV mean,CV std
+Decision Tree (full depth),1.0,0.721,0.735,0.037
+Decision Tree (depth=3),0.846,0.754,0.794,0.044
+Random Forest,1.0,0.803,0.818,0.043
